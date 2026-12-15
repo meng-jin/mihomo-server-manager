@@ -20,14 +20,20 @@ TLS 支持：
 以 `root` 身份在 Debian 12/13 VPS 上执行：
 
 ```bash
+curl -fsSL https://raw.githubusercontent.com/meng-jin/mihomo-server-manager/main/install.sh | bash
+```
+
+首次运行会自动安装基础依赖和 Mihomo 最新版。
+
+也可以下载后运行：
+
+```bash
 curl -fsSL https://raw.githubusercontent.com/meng-jin/mihomo-server-manager/main/mihomo-manager.sh \
   -o /usr/local/sbin/mihomo-manager
 
 chmod +x /usr/local/sbin/mihomo-manager
 mihomo-manager
 ```
-
-首次运行会自动安装基础依赖和 Mihomo 最新版。
 
 如果 GitHub 下载较慢，可以设置镜像前缀：
 
